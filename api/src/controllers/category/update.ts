@@ -1,5 +1,5 @@
 import { Request, Response } from 'express';
-import { updateCategory } from '@/models/category.model';
+import { updateCategory } from '@/models/category';
 import { UpdateCategoryInput } from '@/validators/category.validator';
 
 export const update = async (

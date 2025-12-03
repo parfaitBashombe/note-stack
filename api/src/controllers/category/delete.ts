@@ -1,5 +1,5 @@
 import { Request, Response } from 'express';
-import { deleteCategory } from '@/models/category.model';
+import { deleteCategory } from '@/models/category';
 
 export const remove = async (req: Request, res: Response): Promise<void> => {
   try {

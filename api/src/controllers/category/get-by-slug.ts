@@ -1,5 +1,5 @@
 import { Request, Response } from 'express';
-import { getCategoryBySlug } from '@/models/category.model';
+import { getCategoryBySlug } from '@/models/category';
 
 export const getBySlug = async (req: Request, res: Response): Promise<void> => {
   try {

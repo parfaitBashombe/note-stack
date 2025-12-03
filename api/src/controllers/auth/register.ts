@@ -1,5 +1,5 @@
 import { Request, Response } from 'express';
-import { createUser, findUserByEmail, findUserByUsername, toUserDTO } from '@/models/user.model';
+import { createUser, findUserByEmail, findUserByUsername, toUserDTO } from '@/models/user';
 import { generateToken, generateRefreshToken } from '@/middleware/auth';
 import { RegisterRequest, JWTPayload } from '@/types';
 

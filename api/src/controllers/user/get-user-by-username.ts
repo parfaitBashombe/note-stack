@@ -1,5 +1,5 @@
 import { Request, Response } from 'express';
-import { findUserByUsername, getUserStats, toUserDTO } from '@/models/user.model';
+import { findUserByUsername, getUserStats, toUserDTO } from '@/models/user';
 
 export const getUserByUsername = async (req: Request, res: Response): Promise<void> => {
   try {

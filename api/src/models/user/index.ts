@@ -53,8 +53,16 @@ export const verifyPassword = async (password: string, hash: string): Promise<bo
 };
 
 export const toUserDTO = (user: User): UserDTO => {
-  const { password_hash, ...userDTO } = user;
-  return userDTO as UserDTO;
+  return {
+    id: user.id,
+    username: user.username,
+    email: user.email,
+    role: user.role,
+    full_name: user.full_name,
+    bio: user.bio,
+    avatar_url: user.avatar_url,
+    created_at: user.created_at
+  };
 };
 
 export const updateUserRole = async (userId: string, role: UserRole): Promise<boolean> => {
