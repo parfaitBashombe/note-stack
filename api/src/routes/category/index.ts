@@ -1,22 +1,16 @@
 import { Router } from 'express';
-import { create, list, getBySlug, update, remove } from '@/controllers/category';
-import { authenticate, isManager } from '@/middleware/auth';
-import { validateResource } from '@/middleware/validate-resource';
-import {
-  createCategorySchema,
-  updateCategorySchema,
-  getCategoryBySlugSchema
-} from '@/validators/category.validator';
+import createRoute from './create';
+import listRoute from './list';
+import getBySlugRoute from './get-by-slug';
+import updateRoute from './update';
+import deleteRoute from './delete';
 
 const router: Router = Router();
 
-// Public routes
-router.get('/', list);
-router.get('/:slug', validateResource(getCategoryBySlugSchema), getBySlug);
-
-// Protected routes (Manager/Admin only)
-router.post('/', authenticate, isManager, validateResource(createCategorySchema), create);
-router.put('/:id', authenticate, isManager, validateResource(updateCategorySchema), update);
-router.delete('/:id', authenticate, isManager, remove);
+router.use(listRoute);
+router.use(getBySlugRoute);
+router.use(createRoute);
+router.use(updateRoute);
+router.use(deleteRoute);
 
 export default router;

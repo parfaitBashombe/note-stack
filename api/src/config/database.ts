@@ -1,7 +1,5 @@
 import { createPool } from 'mysql2/promise';
-import dotenv from 'dotenv';
 
-dotenv.config();
 
 const pool = createPool({
   host: process.env.DB_HOST || 'localhost',
@@ -19,10 +17,10 @@ const pool = createPool({
 export const connectDatabase = async (): Promise<void> => {
   try {
     const connection = await pool.getConnection();
-    console.log('✅ MySQL database connected successfully');
+    console.log('MySQL database connected successfully');
     connection.release();
   } catch (error) {
-    console.error('❌ Database connection failed:', error);
+    console.error('Database connection failed:', error);
     process.exit(1);
   }
 };

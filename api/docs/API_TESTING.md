@@ -8,6 +8,8 @@ Complete guide to test all API endpoints with examples using cURL, Postman, and 
 - [Getting Started](#getting-started)
 - [Authentication Endpoints](#authentication-endpoints)
 - [User Endpoints](#user-endpoints)
+- [Category Endpoints](#category-endpoints)
+- [Post Endpoints](#post-endpoints)
 - [Testing Tools](#testing-tools)
 - [Common HTTP Status Codes](#common-http-status-codes)
 
@@ -488,6 +490,26 @@ curl "http://localhost:5000/api/users?page=2&limit=50" \
 **Possible Errors**:
 - **401 Unauthorized**: Not authenticated
 - **403 Forbidden**: Not a manager or admin
+
+---
+
+---
+
+## Post Endpoints
+
+> [!NOTE]
+> For detailed documentation on Post endpoints, please refer to [posts.md](./posts.md).
+
+### 11. List Published Posts
+
+**Endpoint**: `GET /api/posts`
+
+**Description**: Get a list of all published posts.
+
+**cURL**:
+```bash
+curl http://localhost:5000/api/posts
+```
 
 ---
 

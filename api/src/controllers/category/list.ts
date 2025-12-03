@@ -1,5 +1,5 @@
 import { Request, Response } from 'express';
-import { getAllCategories } from '@/models/category.model';
+import { getAllCategories } from '@/models/category';
 
 export const list = async (_req: Request, res: Response): Promise<void> => {
   try {

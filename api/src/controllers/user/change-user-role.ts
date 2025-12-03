@@ -1,5 +1,5 @@
 import { Request, Response } from 'express';
-import { findUserById, updateUserRole, toUserDTO } from '@/models/user.model';
+import { findUserById, updateUserRole, toUserDTO } from '@/models/user';
 import { UserRole } from '@/types';
 
 export const changeUserRole = async (req: Request, res: Response): Promise<void> => {

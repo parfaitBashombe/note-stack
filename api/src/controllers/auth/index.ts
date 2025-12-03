@@ -1,4 +1,4 @@
 export * from './register';
 export * from './login';
-export * from './get-me';
+export * from './profile';
 export * from './refresh-token';
